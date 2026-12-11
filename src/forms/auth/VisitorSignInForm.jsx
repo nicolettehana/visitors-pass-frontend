@@ -89,6 +89,10 @@ const VisitorSignInForm = () => {
           navigate("/sad/register", { replace: true });
           break;
 
+        case "SADR":
+          navigate("/sadr/dashboard", { replace: true });
+          break;
+
         default:
           navigate("/", { replace: true });
       }

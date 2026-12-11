@@ -247,7 +247,9 @@ const ManageUsersTableWrapper = ({
                               ? "red"
                               : row?.role === "SAD"
                                 ? "brand"
-                                : ""
+                                : row?.role === "SADR"
+                                  ? "green"
+                                  : ""
                         }
                       >
                         {row?.role === "ADMIN"

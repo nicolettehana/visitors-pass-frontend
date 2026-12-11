@@ -47,6 +47,9 @@ const GuestRoutes = () => {
   if (profileQuery.isSuccess && profileQuery?.data?.data?.role === "SAD")
     return <Navigate to="/sad/register" />;
 
+  if (profileQuery.isSuccess && profileQuery?.data?.data?.role === "SADR")
+    return <Navigate to="/sadr/dashboard" />;
+
   if (profileQuery.isSuccess && profileQuery?.data?.data?.role === "ADMIN")
     return <Navigate to="/admin/logs" />;
 

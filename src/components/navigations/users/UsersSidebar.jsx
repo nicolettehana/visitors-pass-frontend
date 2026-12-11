@@ -16,7 +16,7 @@ const UsersSidebar = ({ profile }) => {
   // Queries
   const menuQuery = useFetchMenuLinks();
   const sortedMenu = menuQuery?.data?.data?.sort(
-    (a, b) => a.sortOrder - b.sortOrder
+    (a, b) => a.sortOrder - b.sortOrder,
   );
 
   return (
@@ -44,14 +44,16 @@ const UsersSidebar = ({ profile }) => {
               profile?.role === "USER"
                 ? "/user/dashboard"
                 : profile?.role === "DA"
-                ? "/da/dashboard"
-                : profile?.role === "CH"
-                ? "/ch/dashboard"
-                : profile?.role === "ASAD"
-                ? "/asad/visitors"
-                : profile?.role === "SAD"
-                ? "/sad/register"
-                : ""
+                  ? "/da/dashboard"
+                  : profile?.role === "CH"
+                    ? "/ch/dashboard"
+                    : profile?.role === "ASAD"
+                      ? "/asad/visitors"
+                      : profile?.role === "SADR"
+                        ? "/sadr/dashboard"
+                        : profile?.role === "SAD"
+                          ? "/sad/register"
+                          : ""
             }
           >
             <Heading size="md" color="white">

@@ -20,6 +20,13 @@ import VisitorsAdminPage from "./pages/asad/VisitorsAdminPage";
 import DashboardPage from "./pages/asad/DashboardPage";
 import DashboardSADPage from "./pages/sad/DashboardSADPage";
 import VisitorLoginPage from "./pages/home/VisitorLoginPage";
+import SADRRoutes from "./components/routes/SADRRoutes";
+import RoomAllocatorPage from "./pages/sadr/RoomAllocatorPage";
+import OfficesSADRPage from "./pages/sadr/offices/OfficesSADRPage";
+import DepartmentsPage from "./pages/sadr/departments/DepartmentsPage";
+import RoomTypesPage from "./pages/sadr/roomTypes/RoomTypesPage";
+import RoomsPage from "./pages/sadr/rooms/RoomsPage";
+import RoomOccupantsPage from "./pages/sad/RoomOccupantsPage";
 
 const App = () => {
   return (
@@ -44,6 +51,7 @@ const App = () => {
           <Route path="register" element={<CreateRegistrationPage />} />
           <Route path="visitors" element={<VisitorsPage />} />
           <Route path="dashboard" element={<DashboardSADPage />} />
+          <Route path="rooms" element={<RoomOccupantsPage />} />
 
           {/* Profile */}
           <Route path="profile" element={<UserProfilePage />} />
@@ -54,6 +62,19 @@ const App = () => {
           {/* Dashboard */}
           <Route path="dashboard" element={<DashboardPage />} />
           <Route path="visitors" element={<VisitorsAdminPage />} />
+
+          {/* Profile */}
+          <Route path="profile" element={<UserProfilePage />} />
+        </Route>
+
+        {/* SADR ROUTES *******************************************************/}
+        <Route path="/sadr" element={<SADRRoutes />}>
+          {/* Dashboard */}
+          <Route path="dashboard" element={<RoomAllocatorPage />} />
+          <Route path="buildings" element={<OfficesSADRPage />} />
+          <Route path="departments" element={<DepartmentsPage />} />
+          <Route path="room-types" element={<RoomTypesPage />} />
+          <Route path="rooms" element={<RoomsPage />} />
 
           {/* Profile */}
           <Route path="profile" element={<UserProfilePage />} />
